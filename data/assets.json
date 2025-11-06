@@ -1,0 +1,50 @@
+[
+  {
+    "id": "asset-1",
+    "name": "Prime Manhattan Apartment Complex",
+    "category": "Real Estate",
+    "location": "New York, NY",
+    "valueUSD": 2400000,
+    "estYield": 8.2,
+    "tokensAvailable": 860,
+    "tokensTotal": 2400,
+    "authenticated": true,
+    "image": "https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba?q=80&w=1600&auto=format&fit=crop"
+  },
+  {
+    "id": "asset-2",
+    "name": "Downtown Financial Center",
+    "category": "Real Estate",
+    "location": "Singapore",
+    "valueUSD": 5800000,
+    "estYield": 6.7,
+    "tokensAvailable": 2100,
+    "tokensTotal": 5800,
+    "authenticated": true,
+    "image": "https://images.unsplash.com/photo-1494390248081-4e521a5940db?q=80&w=1600&auto=format&fit=crop"
+  },
+  {
+    "id": "asset-3",
+    "name": "LBMA Certified Gold Reserves",
+    "category": "Gold",
+    "location": "Swiss Vault",
+    "valueUSD": 850000,
+    "estYield": 4.1,
+    "tokensAvailable": 340,
+    "tokensTotal": 850,
+    "authenticated": true,
+    "image": "https://images.unsplash.com/photo-1605721911519-3dfeb3be25e7?q=80&w=1600&auto=format&fit=crop"
+  },
+  {
+    "id": "asset-4",
+    "name": "Contemporary Art Collection",
+    "category": "Art",
+    "location": "London Gallery",
+    "valueUSD": 1200000,
+    "estYield": 12.5,
+    "tokensAvailable": 980,
+    "tokensTotal": 1200,
+    "authenticated": true,
+    "image": "https://images.unsplash.com/photo-1504194104404-433180773017?q=80&w=1600&auto=format&fit=crop"
+  }
+]

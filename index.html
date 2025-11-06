@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+  <head>
+    <meta charset="UTF-8">
+
+    <title>RWA Exchange — Tokenized Real World Assets</title>
+
+    <meta name="description" content="The trusted marketplace for tokenized Real World Assets. Authenticate, trade, and earn yield with institutional-grade security.">
+    <meta name="keywords" content="RWA, tokenization, marketplace, yield, real-world assets, compliance, custody, settlement, API, blockchain">
+    <meta name="author" content="RWA Exchange">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+    <link rel="icon" href="img/favicon/favicon.ico" sizes="any">
+    <link rel="icon" href="img/favicon/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="img/favicon/apple-touch-icon.png">
+    <link rel="manifest" href="img/favicon/manifest.webmanifest">
+    <meta property="og:image:height" content="1200">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:title" content="RWA Exchange — Tokenized Real World Assets">
+    <meta property="og:description" content="Authenticate. Trade. Yield. Explore KYC-verified assets and earn from yield pools.">
+    <meta property="og:url" content="https://rwa.exchange"> <meta property="og:image" content="img/og-image.jpg"> <link rel="stylesheet" type="text/css" href="css/loaders/loader.css">
+    <link rel="stylesheet" type="text/css" href="css/plugins.css">
+    <link rel="stylesheet" type="text/css" href="css/main.css">
+    <style>
+      /* marketplace minimal styles */
+      .mp-progress{height:6px;background:var(--base-opp-10,rgba(255,255,255,.08));border-radius:999px;overflow:hidden;margin:.35rem 0 0.5rem}
+      .mp-progress__bar{height:100%;background:var(--additional);}
+    </style>
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FAF7F6">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#161616">
+    <meta name="msapplication-navbutton-color" content="#161616">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    </head>
+
+  <body>
+
+    <div id="loader" class="loader">
+      <div class="loader__wrapper">
+        <div class="loader__content">
+          <div class="loader__count">
+            <span class="count__text">0</span>
+            <span class="count__percent">%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <nav class="mxd-nav__wrap" data-lenis-prevent="">
+
+      <div class="mxd-nav__contain loading__fade">
+        <a href="#0" class="mxd-nav__hamburger">
+          <div class="hamburger__base"></div>
+          <div class="hamburger__line"></div>
+          <div class="hamburger__line"></div>
+        </a>
+      </div>
+      <div class="mxd-menu__wrapper">
+        <div class="mxd-menu__base"></div>
+        <div class="mxd-menu__contain">
+          <div class="mxd-menu__inner">
+            <div class="mxd-menu__left">
+              <p class="mxd-menu__caption menu-fade-in">🔗 Bridge TradFi and DeFi<br>with our RWA infrastructure</p>
+              <div class="main-menu">
+                <nav class="main-menu__content">
+                  <ul id="main-menu" class="main-menu__accordion">
+                    <li class="main-menu__item">
+                      <a class="main-menu__link btn btn-anim" href="marketplace.html">
+                        <span class="btn-caption">Marketplace</span>
+                      </a>
+                    </li>
+                    <li class="main-menu__item">
+                      <a class="main-menu__link btn btn-anim" href="marketplace.html">
+                        <span class="btn-caption">Yield</span>
+                      </a>
+                    </li>
+                    <li class="main-menu__item">
+                      <div class="main-menu__toggle">
+                        <span class="main-menu__link btn btn-anim">
+                          <span class="btn-caption">Platform</span>
+                        </span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" version="1.1" viewBox="0 0 20 20">
+                          <path d="M19.6,9.6h-3.9c-.4,0-1.8-.2-1.8-.2-.6,0-1.1-.2-1.6-.6-.5-.3-.9-.8-1.2-1.2-.3-.4-.4-.9-.5-1.4,0,0,0-1.1-.2-1.5V.4c0-.2-.2-.4-.4-.4s-.4.2-.4.4v4.4c0,.4-.2,1.5-.2,1.5,0,.5-.2,1-.5,1.4-.3.5-.7.9-1.2,1.2s-1,.5-1.6.6c0,0-1.2,0-1.7.2H.4c-.2,0-.4.2-.4.4s.2.4.4.4h4.1c.4,0,1.7.2,1.7.2.6,0,1.1.2,1.6.6.4.3.8.7,1.1,1.1.3.5.5,1,.6,1.6,0,0,0,1.3.2,1.7v4.1c0,.2.2.4.4.4s.4-.2.4-.4v-4.1c0-.4.2-1.7.2-1.7,0-.6.2-1.1.6-1.6.3-.4.7-.8,1.1-1.1.5-.3,1-.5,1.6-.6,0,0,1.3,0,1.8-.2h3.9c.2,0,.4-.2.4-.4s-.2-.4-.4-.4h0Z"/>
+                        </svg>
+                      </div>
+                      <ul class="submenu">
+                        <li class="submenu__item"><a href="#authentication">Authentication</a></li>
+                        <li class="submenu__item"><a href="#dao">DAO</a></li>
+                      </ul>
+                    </li>
+                    <li class="main-menu__item">
+                      <a class="main-menu__link btn btn-anim" href="blog-standard.html">
+                        <span class="btn-caption">Insights</span>
+                      </a>
+                    </li>
+                    <li class="main-menu__item">
+                      <a class="main-menu__link btn btn-anim" href="contact.html">
+                        <span class="btn-caption">Contact</span>
+                      </a>
+                    </li>
+                  </ul>
+                </nav>
+              </div>
+            </div>
+            <div class="mxd-menu__right">
+              <div class="menu-promo">
+                <div class="menu-promo__content">
+                  <p class="menu-promo__caption menu-fade-in">🌍 Tokenize global assets.<br>Accelerate your Web3 venture.</p>
+                  <div class="menu-promo__video">
+                    <img class="menu-video" src="https://dummyimage.com/540x310/0A1635/FFFFFF&text=RWAezy+Infra" alt="RWAezy Infrastructure Graphic">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mxd-menu__data menu-fade-in">
+              <p class="t-xsmall">
+                RWA Infrastructure-as-a-Service
+              </p>
+              <p class="t-xsmall">
+                <i class="ph ph-copyright"></i>
+                2024 RWAezy
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      </nav>
+    <header id="header" class="mxd-header">
+      <div class="mxd-header__logo loading__fade">
+        <a href="index-digital-agency.html" class="mxd-logo">
+          <svg class="mxd-logo__image" version="1.1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 56 56" style="enable-background:new 0 0 56 56;" xml:space="preserve">
+            <style type="text/css">
+              .mxd-logo__bg{fill:var(--base-opp);}
+              .mxd-logo__cat{clip-path:url(#mxd-logo__id);fill:var(--base);}
+            </style>
+            <path class="mxd-logo__bg" d="M56,28c0,11.1-2.9,28-28,28S0,39.1,0,28S2.9,0,28,0S56,16.9,56,28z"/>
+            <g>
+              <defs>
+                <path id="mxd-logo__clippath" d="M28,0C2.9,0,0,16.9,0,28s2.9,28,28,28s28-16.9,28-28S53.1,0,28,0z"/>
+              </defs>
+              <clipPath id="mxd-logo__id">
+                <use xlink:href="#mxd-logo__clippath"  style="overflow:visible;"/>
+              </clipPath>
+              <path class="mxd-logo__cat" d="M33.6,34.5h0.9c0.5,0,0.9,0.4,0.9,0.9v3.7c0,0.5-0.4,0.9-0.9,0.9h-0.9c-0.5,0-0.9-0.4-0.9-0.9v-3.7C32.7,34.9,33.1,34.5,33.6,34.5z M20.5,37.3v1.9c0,0.5,0.4,0.9,0.9,0.9h0.9c0.5,0,0.9-0.4,0.9-0.9v-3.7c0-0.5-0.4-0.9-0.9-0.9h-0.9c-0.5,0-0.9,0.4-0.9,0.9V37.3L20.5,37.3z M39.2,21.5v0.9c0,0.5-0.4,0.9-0.9,0.9h-0.9c-0.5,0-0.9-0.4-0.9-0.9v-0.9c0-0.5,0.4-0.9,0.9-0.9h0.9C38.8,20.5,39.2,21,39.2,21.5z M34.5,26.1h0.9c0.5,0,0.9-0.4,0.9-0.9v-0.9c0-0.5-0.4-0.9-0.9-0.9h-0.9c-0.5,0-0.9,0.4-0.9,0.9v0.9C33.6,25.7,34,26.1,34.5,26.1z M28,26.1h-4.7c-0.5,0-0.9,0.4-0.9,0.9V28c0,0.5,0.4,0.9,0.9,0.9h9.3c0.5,0,0.9-0.4,0.9-0.9v-0.9c0-0.5-0.4-0.9-0.9-0.9H28L28,26.1z M19.6,24.3v0.9c0,0.5,0.4,0.9,0.9,0.9h0.9c0.5,0,0.9-0.4,0.9-0.9v-0.9c0-0.5-0.4-0.9-0.9-0.9h-0.9C20,23.3,19.6,23.8,19.6,24.3z M16.8,21.5v0.9c0,0.5,0.4,0.9,0.9,0.9h0.9c0.5,0,0.9-0.4,0.9-0.9v-0.9c0-0.5-0.4-0.9-0.9-0.9h-0.9C17.2,20.5,16.8,21,16.8,21.5z M14,26.1v4.7c0,0.5,0.4,0.9,0.9,0.9h0.9c0.5,0,0.9-0.4,0.9-0.9v-6.5c0-0.5-0.4-0.9-0.9-0.9h-0.9c-0.5,0-0.9,0.4-0.9,0.9V26.1L14,26.1z M11.2,34.5v1.9c0,0.5-0.4,0.9-0.9,0.9H7.5c-0.5,0-0.9,0.4-0.9,0.9v0.9c0,0.5,0.4,0.9,0.9,0.9h0.9c0.5,0,0.9,0.4,0.9,0.9V42c0,0.5-0.4,0.9-0.9,0.9H7.5c-0.5,0-0.9,0.4-0.9,0.9v0.9c0,0.5,0.4,0.9,0.9,0.9h0.9c0.5,0,0.9,0.4,0.9,0.9V56c0,0.5,0.4,0.9,0.9,0.9h0.9c0.5,0,0.9-0.4,0.9-0.9v-6.5c0-0.5,0.4-0.9,0.9-0.9h3.7c0.5,0,0.9-0.4,0.9-0.9v-0.9c0-0.5-0.4-0.9-0.9-0.9h-3.7c-0.5,0-0.9-0.4-0.9-0.9v-6.5c0-0.5,0.4-0.9,0.9-0.9c0.5,0,0.9-0.4,0.9-0.9v-3.7c0-0.5-0.4-0.9-0.9-0.9h-0.9c-0.5,0-0.9,0.4-0.9,0.9L11.2,34.5L11.2,34.5z M42,26.1v-1.9c0-0.5-0.4-0.9-0.9-0.9h-0.9c-0.5,0-0.9,0.4-0.9,0.9v6.5c0,0.5,0.4,0.9,0.9,0.9h0.9c0.5,0,0.9-0.4,0.9-0.9V26.1L42,26.1z M49.5,39.2v-0.9c0-0.5-0.4-0.9-0.9-0.9h-2.8c-0.5,0-0.9-0.4-0.9-0.9v-3.7c0-0.5-0.4-0.9-0.9-0.9h-0.9c-0.5,0-0.9,0.4-0.9,0.9v3.7c0,0.5,0.4,0.9,0.9,0.9c0.5,0,0.9,0.4,0.9,0.9v6.5c0,0.5-0.4,0.9-0.9,0.9h-3.7c-0.5,0-0.9,0.4-0.9,0.9v0.9c0,0.5,0.4,0.9,0.9,0.9h3.7c0.5,0,0.9,0.4,0.9,0.9V56c0,0.5,0.4,0.9,0.9,0.9h0.9c0.5,0,0.9-0.4,0.9-0.9v-9.3c0-0.5,0.4-0.9,0.9-0.9h0.9c0.5,0,0.9-0.4,0.9-0.9v-0.9c0-0.5-0.4-0.9-0.9-0.9h-0.9c-0.5,0-0.9-0.4-0.9-0.9v-0.9c0-0.5,0.4-0.9,0.9-0.9h0.9C49,40.1,49.5,39.7,49.5,39.2L49.5,39.2z"/>
+            </g>
+          </svg>
+          <span class="mxd-logo__text">RWA Exchange</span>
+          </a>
+        </div>
+      <div class="mxd-header__controls loading__fade">
+        <button id="color-switcher" class="mxd-color-switcher" type="button" role="switch" aria-label="light/dark mode" aria-checked="true"></button>
+        <a class="btn btn-anim btn-default btn-mobile-icon btn-outline slide-right-up" href="contact.html">
+          <span class="btn-caption">Get in Touch</span>
+          <i class="ph-bold ph-arrow-up-right"></i>
+        </a>
+      </div>
+    </header>
+    <main id="mxd-page-content" class="mxd-page-content">
+
+      <div class="mxd-section">
+        <div class="mxd-hero-02 mxd-pinned-fullscreen">
+          <div class="mxd-pinned-fullscreen__static hero-02-fade-out-scroll loading-wrap">
+            <div class="hero-02-static__tl-trigger"></div>
+            <div class="mxd-hero-02-static__top hero-02-static-anim-el">
+              <div class="mxd-container fullwidth-container grid-container">
+                <div class="container-fluid p-0">
+                  <div class="row g-0">
+                    <div class="col-12 col-xl-6 mxd-grid-item no-margin">
+                      <div class="hero-02-static__caption loading__item">
+                        <p class="t-large t-medium t-120 t-bright">Web3 Infrastructure</p>
+                        <p class="t-large t-medium t-120 t-muted">Authenticate. Trade. Yield.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mxd-hero-02-static__center">
+              <div class="mxd-hero-02-marquee">
+                <div class="mxd-hero-02-marquee__image loading__item">
+                  <img class="mxd-move" src="img/03_hero-img.webp" alt="RWA Infrastructure Illustration"> </div>
+                <div class="mxd-hero-02-marquee__line loading__item">
+                  <div class="marquee marquee-left--gsap">
+                    <div class="marquee__toleft">
+                      <div class="marquee__item one-line item-regular text">
+                        <p class="marquee__text">Tokenization API</p>
+                        <div class="marquee__image">
+                          <svg class="mxd-pulse" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="currentColor">
+                            <path fill="currentColor" d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z"/>
+                          </svg>
+                        </div>
+                      </div>
+                      <div class="marquee__item one-line item-regular text">
+                        <p class="marquee__text">Compliance & KYC/AML</p>
+                        <div class="marquee__image">
+                          <svg class="mxd-pulse" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="currentColor">
+                            <path fill="currentColor" d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z"/>
+                          </svg>
+                        </div>
+                      </div>
+                      <div class="marquee__item one-line item-regular text">
+                        <p class="marquee__text">Custody & Settlement</p>
+                        <div class="marquee__image">
+                          <svg class="mxd-pulse" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="currentColor">
+                            <path fill="currentColor" d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z"/>
+                          </svg>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mxd-hero-02-static__bottom hero-02-static-anim-el">
+              <div class="mxd-container fullwidth-container grid-container">
+                <div class="container-fluid p-0">
+                  <div class="row g-0">
+                    <div class="col-12 col-md-6 col-xl-4 mxd-grid-item no-margin">
+                      <div class="mxd-paragraph__lists loading__fade">
+                        <div class="container-fluid p-0">
+                          <div class="row g-0">
+                            <div class="col-6 col-xl-5">
+                              <ul>
+                                <li>
+                                  <p class="t-small anim-uni-in-up">Tokenization APIs</p>
+                                </li>
+                                <li>
+                                  <p class="t-small anim-uni-in-up">Compliance Engine</p>
+                                </li>
+                                <li>
+                                  <p class="t-small anim-uni-in-up">Custody Solutions</p>
+                                </li>
+                                <li>
+                                  <p class="t-small anim-uni-in-up">Data Oracles</p>
+                                </li>
+                                <li>
+                                  <p class="t-small anim-uni-in-up">Fiat On/Off‑Ramp</p>
+                                </li>
+                              </ul>
+                            </div>
+                            <div class="col-6 col-xl-5">
+                              <ul>
+                                <li>
+                                  <p class="t-small anim-uni-in-up">Issuance & SPVs</p>
+                                </li>
+                                <li>
+                                  <p class="t-small anim-uni-in-up">Asset Servicing</p>
+                                </li>
+                                <li>
+                                  <p class="t-small anim-uni-in-up">Secondary Markets</p>
+                                </li>
+                                <li>
+                                  <p class="t-small anim-uni-in-up">Security Tokens</p>
+                                </li>
+                                <li>
+                                  <p class="t-small anim-uni-in-up">Cap Table Mgmt</p>
+                                </li>
+                              </ul>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="mxd-hero-02-static__btn hero-02-static-anim-el loading__fade">
+              <a href="#0" class="btn-rotating btn-rotating-160">
+                <svg version="1.1" id="scrollDown" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" 
+                  viewBox="0 0 160 160" style="enable-background:new 0 0 160 160;" xml:space="preserve" 
+                  class="btn-rotating__text mxd-rotate" data-value="360">
+                  <defs>
+                    <path id="textPath" d="M149.7,80c0,38.5-31.2,69.7-69.7,69.7S10.3,118.5,10.3,80S41.5,10.3,80,10.3S149.7,41.5,149.7,80z"/>
+                  </defs>
+                  <g>
+                    <use xlink:href="#textPath" fill="none"></use>
+                    <text>
+                      <textPath xlink:href="#textPath">Explore Infrastructure * Start Building * Explore Infrastructure * </textPath>
+                    </text>
+                  </g>
+                </svg>
+                <i class="ph-bold ph-arrow-down" style="font-size: 24px; color: var(--additional);"></i>
+              </a>
+            </div>
+          </div>
+          <div class="mxd-pinned-fullscreen__scroll">
+            <div class="mxd-hero-02-scroll__wrap">
+              <div class="mxd-hero-02-scroll__images">
+                <div class="mxd-hero-02-images__row mxd-hero-02-images__row-01">
+                  <a class="mxd-hero-02-image__portrait portrait-01" href="project-details.html">
+                    <div class="mxd-hero-02-image__inner type-01 anim-uni-in-up">
+                      <img src="https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba?auto=format&fit=crop&w=800&h=1200&q=80" alt="Tokenized Real Estate">
+                      <div class="mxd-preview-hover">
+                        <i class="mxd-preview-hover__icon icon-small">
+                          <img src="img/icons/icon-eye.svg" alt="Eye Icon">
+                        </i>
+                      </div>
+                    </div>
+                  </a>
+                  <a class="mxd-hero-02-image__landscape landscape-01" href="project-details.html">
+                    <div class="mxd-hero-02-image__inner type-03 anim-uni-in-up">
+                      <img src="https://images.unsplash.com/photo-1605721911519-3dfeb3be25e7?auto=format&fit=crop&w=1200&h=800&q=80" alt="Tokenized Gold Reserves">
+                      <div class="mxd-preview-hover">
+                        <i class="mxd-preview-hover__icon icon-small">
+                          <img src="img/icons/icon-eye.svg" alt="Eye Icon">
+                        </i>
+                      </div>
+                    </div>
+                  </a>
+                  <a class="mxd-hero-02-image__portrait portrait-02" href="project-details.html">
+                    <div class="mxd-hero-02-image__inner type-01 anim-uni-in-up">
+                      <img src="https://images.unsplash.com/photo-1504194104404-433180773017?auto=format&fit=crop&w=800&h=1200&q=80" alt="Tokenized Fine Art">
+                      <div class="mxd-preview-hover">
+                        <i class="mxd-preview-hover__icon icon-small">
+                          <img src="img/icons/icon-eye.svg" alt="Eye Icon">
+                        </i>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="mxd-hero-02-images__row mxd-hero-02-images__row-02">
+                  <a class="mxd-hero-02-image__landscape landscape-02" href="project-details.html">
+                    <div class="mxd-hero-02-image__inner type-03 anim-uni-in-up">
+                      <img src="https://images.unsplash.com/photo-1526378722484-bd91ca387e72?auto=format&fit=crop&w=1200&h=800&q=80" alt="Financial Instrument Token">
+                      <div class="mxd-preview-hover">
+                        <i class="mxd-preview-hover__icon icon-small">
+                          <img src="img/icons/icon-eye.svg" alt="Eye Icon">
+                        </i>
+                      </div>
+                    </div>
+                  </a>
+                  <a class="mxd-hero-02-image__portrait portrait-xl portrait-03" href="project-details.html">
+                    <div class="mxd-hero-02-image__inner type-02 anim-uni-in-up">
+                      <img src="https://images.unsplash.com/photo-1559526323-cb2f2fe2591e?auto=format&fit=crop&w=1000&h=1300&q=80" alt="Tokenized Bonds and Equities">
+                      <div class="mxd-preview-hover">
+                        <i class="mxd-preview-hover__icon icon-small">
+                          <img src="img/icons/icon-eye.svg" alt="Eye Icon">
+                        </i>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+                <div class="mxd-hero-02-images__row mxd-hero-02-images__row-03">
+                  <a class="mxd-hero-02-image__portrait portrait-04" href="project-details.html">
+                    <div class="mxd-hero-02-image__inner type-01 anim-uni-in-up">
+                      <img src="https://images.unsplash.com/photo-1542228262-3d663b306fbe?auto=format&fit=crop&w=800&h=1200&q=80" alt="Commodities Tokens">
+                      <div class="mxd-preview-hover">
+                        <i class="mxd-preview-hover__icon icon-small">
+                          <img src="img/icons/icon-eye.svg" alt="Eye Icon">
+                        </i>
+                      </div>
+                    </div>
+                  </a>
+                  <a class="mxd-hero-02-image__landscape landscape-03" href="project-details.html">
+                    <div class="mxd-hero-02-image__inner type-03 anim-uni-in-up">
+                      <img src="https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?auto=format&fit=crop&w=1200&h=800&q=80" alt="Luxury Goods NFT">
+                      <div class="mxd-preview-hover">
+                        <i class="mxd-preview-hover__icon icon-small">
+                          <img src="img/icons/icon-eye.svg" alt="Eye Icon">
+                        </i>
+                      </div>
+                    </div>
+                  </a>
+                  <a class="mxd-hero-02-image__portrait portrait-05" href="project-details.html">
+                    <div class="mxd-hero-02-image__inner type-01 anim-uni-in-up">
+                      <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=800&h=1200&q=80" alt="Tokenized SPV">
+                      <div class="mxd-preview-hover">
+                        <i class="mxd-preview-hover__icon icon-small">
+                          <img src="img/icons/icon-eye.svg" alt="Eye Icon">
+                        </i>
+                      </div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mxd-pinned-fullscreen__tl-trigger"></div>
+        </div>
+      </div>
+      <div class="mxd-section padding-stacked-section">
+        <div class="mxd-container grid-container">
+
+          <div class="mxd-block mxd-grid-item no-margin">
+            <div class="content__block">
+              <div class="stack-wrapper mxd-hero-02-stack">
+                <div class="stack-offset"></div>
+                <div class="services-stack">
+                  <div class="stack-item">
+                    <div class="mxd-services-stack__inner showcase-inner bg-base-opp">
+                      <div class="mxd-services-stack__container">
+                        <div class="mxd-services-stack__title showcase-title">
+                          <h3 class="opposite">Tokenization APIs</h3>
+                          <span class="mxd-services-stack__number t-opp-muted">/01</span>
+                        </div>
+                        <div class="mxd-services-stack__info showcase-info">
+                          <p class="t-opposite">Simple, modular APIs for converting any RWA—from real estate to art—into compliant, digital tokens on-chain.</p>
+                        </div>
+                        <div class="mxd-services-stack__works">
+                          <a class="mxd-services-stack__work" href="project-details.html">
+                            <img class="mxd-services-stack__preview" src="https://dummyimage.com/800x400/0A1635/FFFFFF&text=ERC-3643+Security+Token" alt="Security Token Standard">
+                            <div class="mxd-services-stack__tags tags-absolute">
+                              <span class="tag tag-default tag-permanent">ERC-3643</span>
+                              <span class="tag tag-default tag-permanent">Real-Time Data</span>
+                              <span class="tag tag-default tag-permanent">Automated</span>
+                            </div>
+                            <div class="mxd-preview-hover">
+                              <i class="mxd-preview-hover__icon icon-small">
+                                <img src="img/icons/icon-eye.svg" alt="Eye Icon">
+                              </i>
+                            </div>
+                          </a>
+                          <a class="mxd-services-stack__work" href="project-details.html">
+                            <img class="mxd-services-stack__preview" src="https://dummyimage.com/800x400/0A1635/FFFFFF&text=NFT+for+Fractional+Ownership" alt="Fractional Ownership NFT">
+                            <div class="mxd-services-stack__tags tags-absolute">
+                              <span class="tag tag-default tag-permanent">Fractionalization</span>
+                              <span class="tag tag-default tag-permanent">NFT</span>
+                              <span class="tag tag-default tag-permanent">Asset ID</span>
+                            </div>
+                            <div class="mxd-preview-hover">
+                              <i class="mxd-preview-hover__icon icon-small">
+                                <img src="img/icons/icon-eye.svg" alt="Eye Icon">
+                              </i>
+                            </div>
+                          </a>
+                        </div>
+                      </div>
+                      
+                    </div>
+                  </div>
+                  <div class="stack-item">
+                    <div class="mxd-services-stack__inner showcase-inner bg-accent">
+                      <div class="mxd-services-stack__title showcase-title">
+                        <h3 class="opposite">Compliance & Servicing</h3>
+                        <span class="mxd-services-stack__number t-opp-brigth">/02</span>
+                      </div>
+                      <div class="mxd-services-stack__info showcase-info">
+                        <p class="t-opposite">Built-in KYC/AML, investor accreditation, and automated asset servicing for a compliant, liquid, and global market.</p>
+                      </div>
+                      <div class="mxd-services-stack__works">
+                        <a class="mxd-services-stack__work" href="project-details.html">
+                          <img class="mxd-services-stack__preview" src="https://dummyimage.com/800x400/0A1635/FFFFFF&text=Automated+Dividend+Payouts" alt="Automated Dividend Payouts">
+                          <div class="mxd-services-stack__tags tags-absolute">
+                            <span class="tag tag-default tag-permanent">KYC/AML</span>
+                            <span class="tag tag-default tag-permanent">Cap Table</span>
+                            <span class="tag tag-default tag-permanent">SPV Structuring</span>
+                          </div>
+                          <div class="mxd-preview-hover">
+                            <i class="mxd-preview-hover__icon icon-small">
+                              <img src="img/icons/icon-eye.svg" alt="Eye Icon">
+                            </i>
+                          </div>
+                        </a>
+                        <a class="mxd-services-stack__work" href="project-details.html">
+                          <img class="mxd-services-stack__preview" src="https://dummyimage.com/800x400/0A1635/FFFFFF&text=Global+Regulatory+Check" alt="Global Regulatory Check">
+                          <div class="mxd-services-stack__tags tags-absolute">
+                            <span class="tag tag-default tag-permanent">Global Compliance</span>
+                            <span class="tag tag-default tag-permanent">Investor Vetting</span>
+                            <span class="tag tag-default tag-permanent">Smart Contract Logic</span>
+                          </div>
+                          <div class="mxd-preview-hover">
+                            <i class="mxd-preview-hover__icon icon-small">
+                              <img src="img/icons/icon-eye.svg" alt="Eye Icon">
+                            </i>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="stack-item">
+                    <div class="mxd-services-stack__inner radius-dark showcase-inner bg-base-tint">
+                      <div class="mxd-services-stack__title showcase-title">
+                        <h3>Custody & Liquidity</h3>
+                        <span class="mxd-services-stack__number t-muted-extra">/03</span>
+                      </div>
+                      <div class="mxd-services-stack__info showcase-info">
+                        <p>Secure digital asset custody (MPC/MultiSig) and integrated secondary marketplace rails for instant liquidity and transferability.</p>
+                      </div>
+                      <div class="mxd-services-stack__works">
+                        <a class="mxd-services-stack__work" href="project-details.html">
+                          <img class="mxd-services-stack__preview" src="https://dummyimage.com/800x400/0A1635/FFFFFF&text=Secure+MPC+Custody" alt="Multi-Party Computation Custody">
+                          <div class="mxd-services-stack__tags tags-absolute">
+                            <span class="tag tag-default tag-permanent">MPC/MultiSig</span>
+                            <span class="tag tag-default tag-permanent">Wallet Security</span>
+                            <span class="tag tag-default tag-permanent">Off-Chain Asset Vaulting</span>
+                          </div>
+                          <div class="mxd-preview-hover">
+                            <i class="mxd-preview-hover__icon icon-small">
+                              <img src="img/icons/icon-eye.svg" alt="Eye Icon">
+                            </i>
+                          </div>
+                        </a>
+                        <a class="mxd-services-stack__work" href="project-details.html">
+                          <img class="mxd-services-stack__preview" src="https://dummyimage.com/800x400/0A1635/FFFFFF&text=Secondary+Market+Integration" alt="Secondary Market Integration">
+                          <div class="mxd-services-stack__tags tags-absolute">
+                            <span class="tag tag-default tag-permanent">DEX/ATS Ready</span>
+                            <span class="tag tag-default tag-permanent">Enhanced Liquidity</span>
+                            <span class="tag tag-default tag-permanent">On-Demand Trading</span>
+                          </div>
+                          <div class="mxd-preview-hover">
+                            <i class="mxd-preview-hover__icon icon-small">
+                              <img src="img/icons/icon-eye.svg" alt="Eye Icon">
+                            </i>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="stack-item">
+                    <div class="mxd-services-stack__inner showcase-inner bg-base-opp">
+                      <div class="mxd-services-stack__title showcase-title">
+                        <h3 class="opposite">Yield & DeFi Access</h3>
+                        <span class="mxd-services-stack__number t-opp-muted">/04</span>
+                      </div>
+                      <div class="mxd-services-stack__info showcase-info">
+                        <p class="t-opposite">Enable yield generation and seamless use of tokenized assets in lending protocols and automated market makers (AMMs).</p>
+                      </div>
+                      <div class="mxd-services-stack__works">
+                        <a class="mxd-services-stack__work" href="project-details.html">
+                          <img class="mxd-services-stack__preview" src="https://dummyimage.com/800x400/0A1635/FFFFFF&text=DeFi+Lending+Protocol" alt="DeFi Lending Protocol">
+                          <div class="mxd-services-stack__tags tags-absolute">
+                            <span class="tag tag-default tag-permanent">Lending Collateral</span>
+                            <span class="tag tag-default tag-permanent">AMM Pools</span>
+                          </div>
+                          <div class="mxd-preview-hover">
+                            <i class="mxd-preview-hover__icon icon-small">
+                              <img src="img/icons/icon-eye.svg" alt="Eye Icon">
+                            </i>
+                          </div>
+                        </a>
+                        <a class="mxd-services-stack__work" href="project-details.html">
+                          <img class="mxd-services-stack__preview" src="https://dummyimage.com/800x400/0A1635/FFFFFF&text=Cross-Chain+Interoperability" alt="Cross-Chain Bridge">
+                          <div class="mxd-services-stack__tags tags-absolute">
+                            <span class="tag tag-default tag-permanent">CCIP Integration</span>
+                            <span class="tag tag-default tag-permanent">Global Markets</span>
+                            <span class="tag tag-default tag-permanent">Cross-Chain</span>
+                          </div>
+                          <div class="mxd-preview-hover">
+                            <i class="mxd-preview-hover__icon icon-small">
+                              <img src="img/icons/icon-eye.svg" alt="Eye Icon">
+                            </i>
+                          </div>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          </div>
+      </div>
+      
+      <div class="mxd-section padding-mtext-pre-grid">
+        <div class="mxd-container fullwidth-container">
+
+          <div class="mxd-block">
+            <div class="marquee marquee-right--gsap muted-extra">
+              <div class="marquee__toright">
+                <div class="marquee__item one-line item-regular text">
+                  <p class="marquee__text">Compliance</p>
+                  <div class="marquee__image">
+                    <svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="currentColor">
+                      <path fill="currentColor" d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z"/>
+                    </svg>
+                  </div>
+                </div>
+                <div class="marquee__item one-line item-regular text">
+                  <p class="marquee__text">Tokenization</p>
+                  <div class="marquee__image">
+                    <svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="currentColor">
+                      <path fill="currentColor" d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z"/>
+                    </svg>
+                  </div>
+                </div>
+                <div class="marquee__item one-line item-regular text">
+                  <p class="marquee__text">Liquidity</p>
+                  <div class="marquee__image">
+                    <svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="currentColor">
+                      <path fill="currentColor" d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z"/>
+                    </svg>
+                  </div>
+                </div>
+                <div class="marquee__item one-line item-regular text">
+                  <p class="marquee__text">Custody</p>
+                  <div class="marquee__image">
+                    <svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="currentColor">
+                      <path fill="currentColor" d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z"/>
+                    </svg>
+                  </div>
+                </div>
+                <div class="marquee__item one-line item-regular text">
+                  <p class="marquee__text">Issuance</p>
+                  <div class="marquee__image">
+                    <svg version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="currentColor">
+                      <path fill="currentColor" d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z"/>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          </div>
+      </div>
+      <div class="mxd-section overflow-hidden padding-pre-title">
+        <div class="mxd-container grid-container">
+
+          <div class="mxd-block">
+            <div class="mxd-stats-cards">
+              <div class="container-fluid px-0">
+                <div class="row gx-0">
+                  <div class="col-12 col-xl-5 mxd-stats-cards__item mxd-grid-item anim-uni-scale-in-right">
+                    <div class="mxd-stats-cards__inner align-end bg-accent radius-m padding-4">
+                      <div class="mxd-counter align-end">
+                        <p id="stats-counter-1" class="mxd-counter__number mxd-stats-number opposite">$0</p>
+                        <p class="mxd-counter__descr t-140 t-bright opposite">Total Value Locked<br>in Protocol</p>
+                      </div>
+                      <div class="mxd-stats-cards__btngroup">
+                        <a class="btn btn-anim btn-default btn-outline opposite slide-right-up" href="about-us.html">
+                          <span class="btn-caption">Platform Stats</span>
+                          <i class="ph-bold ph-arrow-up-right"></i>
+                        </a>
+                      </div>
+                      <div class="mxd-stats-cards__image mxd-stats-cards-image-1">
+                        <img src="https://dummyimage.com/800x800/FFA500/000000&text=Vault" alt="Vault Illustration">
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-xl-7 mxd-stats-cards__item mxd-grid-item anim-uni-scale-in-left">
+                    <div class="mxd-stats-cards__inner align-end bg-base-tint radius-m padding-4">
+                      <div class="mxd-stats-cards__btngroup">
+                        <div class="mxd-avatars">
+                          <div class="mxd-avatars__item">
+                            <img src="https://dummyimage.com/300x300/5d5d5d/838383" alt="Investor Avatar">
+                          </div>
+                          <div class="mxd-avatars__item bg-base-opp">
+                            <i class="ph-bold ph-user-circle" style="font-size: 20px; color: var(--additional);"></i>
+                          </div>
+                          <div class="mxd-avatars__item">
+                            <img src="https://dummyimage.com/300x300/5d5d5d/838383" alt="Investor Avatar">
+                          </div>
+                        </div>
+                      </div>
+                      <div class="mxd-counter align-end">
+                        <p id="stats-counter-2" class="mxd-counter__number mxd-stats-number">0</p>
+                        <p class="mxd-counter__descr t-140 t-bright">Individual & Institutional<br>Token Holders</p>
+                      </div>
+                      <div class="mxd-stats-cards__image mxd-stats-cards-image-2">
+                        <img src="https://dummyimage.com/800x800/1E90FF/FFFFFF&text=Investors" alt="Investor Group Illustration">
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-xl-7 mxd-stats-cards__item mxd-grid-item anim-uni-scale-in-right">
+                    <div class="mxd-stats-cards__inner bg-base-tint radius-m padding-4">
+                      <div class="mxd-counter">
+                        <p id="stats-counter-3" class="mxd-counter__number mxd-stats-number">0</p>
+                        <p class="mxd-counter__descr t-140 t-bright">Jurisdictions supported<br>with built-in compliance</p>
+                      </div>
+                      <div class="mxd-stats-cards__btngroup">
+                        <a class="btn btn-anim btn-default btn-outline slide-right-down" href="compliance.html">
+                          <span class="btn-caption">View Compliance</span>
+                          <i class="ph-bold ph-arrow-down-right"></i>
+                        </a>
+                      </div>
+                      <div class="mxd-stats-cards__image mxd-stats-cards-image-3">
+                        <img src="https://dummyimage.com/800x800/228B22/FFFFFF&text=Global+Compliance" alt="Compliance Illustration">
+                      </div>
+                    </div>
+                  </div> 
+                  <div class="col-12 col-xl-5 mxd-stats-cards__item mxd-grid-item anim-uni-scale-in-left">
+                    <div class="mxd-stats-cards__inner bg-base-tint radius-m padding-4">
+                      <div class="mxd-counter">
+                        <p id="stats-counter-4" class="mxd-counter__number mxd-stats-number">0</p>
+                        <p class="mxd-counter__descr t-140 t-bright">Real-World Assets<br>successfully tokenized</p>
+                      </div>
+                      <div class="mxd-stats-cards__btngroup">
+                        <a class="btn btn-anim btn-default btn-outline slide-right-up" href="works-masonry.html">
+                          <span class="btn-caption">Our Solutions</span>
+                          <i class="ph-bold ph-arrow-up-right"></i>
+                        </a>
+                      </div>
+                      <div class="mxd-stats-cards__image mxd-stats-cards-image-4">
+                        <img src="https://dummyimage.com/800x800/800080/FFFFFF&text=Token+Icon" alt="Token Icon Illustration">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          </div>
+      </div>
+      <div class="mxd-section padding-pre-grid">
+        <div class="mxd-container grid-container">
+        
+          <div class="mxd-block">
+            <div class="container-fluid px-0">
+              <div class="row gx-0">
+                <div class="col-12 col-xl-5 mxd-grid-item no-margin">
+                  <div class="mxd-block__name">
+                    <h2 class="reveal-type anim-uni-in-up">What is RWAezy?</h2>
+                  </div>
+                </div>
+                <div class="col-12 col-xl-6 mxd-grid-item no-margin">
+                  <div class="mxd-block__content">
+                    <div class="mxd-block__paragraph">
+                      <p class="t-large t-bright anim-uni-in-up">We are the **developer-first infrastructure** platform that makes tokenizing, issuing, and servicing Real World Assets (RWAs) as easy as calling an API.</p>
+                      <p class="anim-uni-in-up">Our core strength lies in bridging traditional finance with the efficiency of blockchain. We provide the essential building blocks—from compliant token standards like ERC-3643 and integrated KYC/AML to secure custody and off-chain asset verification using data oracles—allowing you to launch a secure and liquid RWA project quickly.</p>
+                      <div class="mxd-paragraph__controls anim-uni-in-up">
+                        <a class="btn btn-anim btn-default btn-outline slide-right-up" href="about-us.html">
+                          <span class="btn-caption">About Our Infrastructure</span>
+                          <i class="ph-bold ph-arrow-up-right"></i>
+                        </a>
+                      </div>
+                      
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          </div>
+      </div>
+      <div class="mxd-section padding-pre-title">
+        <div class="mxd-container grid-container">
+
+          <div class="mxd-block">
+            <div class="mxd-partners-cards">
+              <div class="container-fluid p-0">
+                <div class="row g-0">
+                  <div class="col-12 col-md-6 col-xl-3 mxd-partners-cards__item mxd-grid-item animate-card-4">
+                    <a class="mxd-partners-cards__inner" href="#0">
+                      <div class="mxd-partners-cards__logo">
+                        <img src="img/brands/chainlink.svg" alt="Chainlink Logo - Oracle Provider"> </div>
+                    </a>
+                  </div>
+                  <div class="col-12 col-md-6 col-xl-3 mxd-partners-cards__item mxd-grid-item animate-card-4">
+                    <a class="mxd-partners-cards__inner" href="#0">
+                      <div class="mxd-partners-cards__logo">
+                        <img src="img/brands/securitize.svg" alt="Securitize Placeholder - Tokenization Partner"> </div>
+                    </a>
+                  </div>
+                  <div class="col-12 col-md-6 col-xl-3 mxd-partners-cards__item mxd-grid-item animate-card-4">
+                    <a class="mxd-partners-cards__inner" href="#0">
+                      <div class="mxd-partners-cards__logo">
+                        <img src="img/brands/fireblocks.svg" alt="Fireblocks Placeholder - Custody Partner"> </div>
+                    </a>
+                  </div>
+                  <div class="col-12 col-md-6 col-xl-3 mxd-partners-cards__item mxd-grid-item animate-card-4">
+                    <a class="mxd-partners-cards__inner" href="#0">
+                      <div class="mxd-partners-cards__logo">
+                        <img src="img/brands/polygon.svg" alt="Polygon Placeholder - Blockchain Partner"> </div>
+                    </a>
+                  </div>
+                  <div class="col-12 col-md-6 col-xl-3 mxd-partners-cards__item mxd-grid-item animate-card-4">
+                    <a class="mxd-partners-cards__inner" href="#0">
+                      <div class="mxd-partners-cards__logo">
+                        <img src="img/brands/avalanche.svg" alt="Avalanche Placeholder - Blockchain Partner"> </div>
+                    </a>
+                  </div>
+                  <div class="col-12 col-md-6 col-xl-3 mxd-partners-cards__item mxd-grid-item animate-card-4">
+                    <a class="mxd-partners-cards__inner" href="#0">
+                      <div class="mxd-partners-cards__logo">
+                        <img src="img/brands/coinbase.svg" alt="Coinbase Placeholder - Custody/Liquidity Partner"> </div>
+                    </a>
+                  </div>
+                  <div class="col-12 col-md-6 col-xl-3 mxd-partners-cards__item mxd-grid-item animate-card-4">
+                    <a class="mxd-partners-cards__inner" href="#0">
+                      <div class="mxd-partners-cards__logo">
+                        <img src="img/brands/uniswap.svg" alt="Uniswap Placeholder - DEX Integration"> </div>
+                    </a>
+                  </div>
+                  <div class="col-12 col-md-6 col-xl-3 mxd-partners-cards__item mxd-grid-item animate-card-4">
+                    <a class="mxd-partners-cards__inner" href="#0">
+                      <div class="mxd-partners-cards__logo">
+                        <img src="img/brands/moodys.svg" alt="Moody's Placeholder - Data/Ratings Partner"> </div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          </div>
+      </div>
+      <!-- Marketplace Section -->
+      <div id="marketplace" class="mxd-section padding-grid-pre-mtext">
+        <div class="mxd-container grid-container">
+          <div class="mxd-block">
+            <div class="mxd-section-title">
+              <div class="container-fluid p-0">
+                <div class="row g-0">
+                  <div class="col-12 col-xl-6 mxd-grid-item no-margin">
+                    <div class="mxd-section-title__hrtitle">
+                      <h2 class="reveal-type">Authenticated Assets</h2>
+                    </div>
+                  </div>
+                  <div class="col-12 col-xl-6 mxd-grid-item no-margin">
+                    <div class="mxd-section-title__hrdescr">
+                      <!-- toolbar -->
+                      <div class="container-fluid p-0">
+                        <div class="row g-0">
+                          <div class="col-12 col-md-7 anim-uni-in-up" style="padding-right:1rem;">
+                            <input id="mp-search" type="text" class="mxd-form-input" placeholder="Search assets or locations..." style="width:100%;">
+                          </div>
+                          <div class="col-8 col-md-3 anim-uni-in-up" style="padding-right:1rem;">
+                            <select id="mp-filter" class="mxd-form-input" style="width:100%;">
+                              <option value="All">All Assets</option>
+                              <option value="Real Estate">Real Estate</option>
+                              <option value="Gold">Gold</option>
+                              <option value="Art">Art</option>
+                            </select>
+                          </div>
+                          <div class="col-4 col-md-2 anim-uni-in-up" style="display:flex;justify-content:flex-end;align-items:center;">
+                            <span class="t-xsmall t-muted">Grid</span>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- KPIs -->
+                      <div class="container-fluid p-0">
+                        <div class="row g-0">
+                          <div class="col-6 col-md-3 anim-uni-in-up">
+                            <p class="t-small t-muted">Assets</p>
+                            <h5 class="t-medium" id="kpi-assets">0</h5>
+                          </div>
+                          <div class="col-6 col-md-3 anim-uni-in-up">
+                            <p class="t-small t-muted">Total Value</p>
+                            <h5 class="t-medium" id="kpi-total">$0</h5>
+                          </div>
+                          <div class="col-6 col-md-3 anim-uni-in-up">
+                            <p class="t-small t-muted">Avg. Yield</p>
+                            <h5 class="t-medium" id="kpi-yield">0.0%</h5>
+                          </div>
+                          <div class="col-6 col-md-3 anim-uni-in-up">
+                            <p class="t-small t-muted">Authenticated</p>
+                            <h5 class="t-medium" id="kpi-auth">0</h5>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mxd-block">
+            <div class="mxd-blog-preview">
+              <div class="container-fluid p-0">
+                <div class="row g-0" id="marketplace-grid">
+                  <!-- dynamic cards injected by marketplace.js -->
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mxd-block">
+            <div class="mxd-section-title__hrcontrols anim-uni-in-up">
+              <a class="btn btn-anim btn-default btn-outline slide-right-up" href="marketplace.html"><span class="btn-caption">View Marketplace</span><i class="ph-bold ph-arrow-up-right"></i></a>
+              <p class="t-xsmall t-muted" style="margin-top: 1rem;">Showing 4 of 4 assets</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+
+      
+
+      <div class="mxd-section padding-blog">
+        <div class="mxd-container grid-container">
+
+          <div class="mxd-block">
+            <div class="mxd-section-title pre-grid">
+              <div class="container-fluid p-0">
+                <div class="row g-0">
+                  <div class="col-12 col-xl-5 mxd-grid-item no-margin">
+                    <div class="mxd-section-title__hrtitle">
+                      <h2 class="reveal-type anim-uni-in-up">RWA Insights</h2>
+                    </div>
+                  </div>
+                  <div class="col-12 col-xl-4 mxd-grid-item no-margin">
+                    <div class="mxd-section-title__hrdescr">
+                      <p class="anim-uni-in-up">Latest analyses on compliance, tokenization standards, and the growth of the Real World Asset ecosystem.</p>
+                    </div>
+                  </div>
+                  <div class="col-12 col-xl-3 mxd-grid-item no-margin">
+                    <div class="mxd-section-title__hrcontrols anim-uni-in-up">
+                      <a class="btn btn-anim btn-default btn-outline slide-right-up" href="blog-standard.html">
+                        <span class="btn-caption">All Insights</span>
+                        <i class="ph-bold ph-arrow-up-right"></i>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="mxd-block">
+            <div class="mxd-blog-preview">
+              <div class="container-fluid p-0">
+                <div class="row g-0">
+                  <div class="col-12 col-xl-4 mxd-blog-preview__item mxd-grid-item animate-card-3">
+                    <a class="mxd-blog-preview__media" href="blog-article.html">
+                      <div class="mxd-blog-preview__image blog-preview-image-1 parallax-img-small">
+                        <img class="parallax-img-small" src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1000&h=1250&q=80" alt="Compliance Guide Cover">
+                      </div>
+                      <div class="mxd-preview-hover">
+                        <i class="mxd-preview-hover__icon">
+                          <img src="img/icons/icon-eye.svg" alt="Eye Icon">
+                        </i>
+                      </div>
+                      <div class="mxd-blog-preview__tags">
+                        <span class="tag tag-default tag-permanent">Regulation</span>
+                        <span class="tag tag-default tag-permanent">Compliance</span>
+                      </div>
+                    </a>
+                    <div class="mxd-blog-preview__data">
+                      <a class="anim-uni-in-up" href="blog-article.html">The New Era of RWA <span>Compliance and Licensing</span></a>
+                    </div>
+                  </div>
+                  <div class="col-12 col-xl-4 mxd-blog-preview__item mxd-grid-item animate-card-3">
+                    <a class="mxd-blog-preview__media" href="blog-article.html">
+                      <div class="mxd-blog-preview__image blog-preview-image-2 parallax-img-small">
+                        <img class="parallax-img-small" src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?auto=format&fit=crop&w=1000&h=1250&q=80" alt="ERC-3643 Token Standard Graphic">
+                      </div>
+                      <div class="mxd-preview-hover">
+                        <i class="mxd-preview-hover__icon">
+                          <img src="img/icons/icon-eye.svg" alt="Eye Icon">
+                        </i>
+                      </div>
+                      <div class="mxd-blog-preview__tags">
+                        <span class="tag tag-default tag-permanent">Tech</span>
+                        <span class="tag tag-default tag-permanent">Standards</span>
+                      </div>
+                    </a>
+                    <div class="mxd-blog-preview__data">
+                      <a class="anim-uni-in-up" href="blog-article.html">Why <span>Permissioned Tokens</span> are key for institutional RWA</a>
+                    </div>
+                  </div>
+                  <div class="col-12 col-xl-4 mxd-blog-preview__item mxd-grid-item animate-card-3">
+                    <a class="mxd-blog-preview__media" href="blog-article.html">
+                      <div class="mxd-blog-preview__image blog-preview-image-3 parallax-img-small">
+                        <img class="parallax-img-small" src="https://images.unsplash.com/photo-1517148815978-75f6acaaf32c?auto=format&fit=crop&w=1000&h=1250&q=80" alt="RWA DeFi Yield Chart">
+                      </div>
+                      <div class="mxd-preview-hover">
+                        <i class="mxd-preview-hover__icon">
+                          <img src="img/icons/icon-eye.svg" alt="Eye Icon">
+                        </i>
+                      </div>
+                      <div class="mxd-blog-preview__tags">
+                        <span class="tag tag-default tag-permanent">DeFi</span>
+                        <span class="tag tag-default tag-permanent">Yield</span>
+                      </div>
+                    </a>
+                    <div class="mxd-blog-preview__data">
+                      <a class="anim-uni-in-up" href="blog-article.html">Generating <span>Sustainable Yield</span> with tokenized Real Assets</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          </div>
+      </div>
+      <div class="mxd-section overflow-hidden">
+        <div class="mxd-container">
+
+          <div class="mxd-block">
+            <div class="mxd-promo">
+              <div class="mxd-promo__inner anim-zoom-out-container">
+                <div class="mxd-promo__bg"></div>
+                <div class="mxd-promo__content">
+                  <p class="mxd-promo__title anim-uni-in-up">
+                    <span class="mxd-promo__icon">
+                      <img src="https://dummyimage.com/100x100/1E90FF/FFFFFF&text=API" alt="API Icon">
+                    </span>
+                    <span class="mxd-promo__caption reveal-type">Ready to build your RWA solution?</span>
+                  </p>
+                  <div class="mxd-promo__controls anim-uni-in-up">
+                    <a class="btn btn-anim btn-default btn-large btn-additional slide-right-up" href="contact.html">
+                      <span class="btn-caption">Get API Access</span>
+                      <i class="ph-bold ph-arrow-up-right"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="mxd-promo__images">
+                  <img class="promo-image promo-image-1" src="https://dummyimage.com/600x600/0A1635/FFFFFF&text=Code+Snippet" alt="Code Snippet">
+                  <img class="promo-image promo-image-2" src="https://dummyimage.com/300x300/0A1635/FFFFFF&text=Blockchain+Logo" alt="Blockchain Logo">
+                </div>
+              </div>
+            </div>
+          </div>
+          </div>
+      </div>
+      </main>
+    <footer id="mxd-footer" class="mxd-footer">
+
+      <div class="mxd-footer__text-wrap">
+        <div class="fullwidth-text__tl-trigger"></div>
+        <div class="mxd-footer__fullwidth-text anim-top-to-bottom">
+          <span class="mxd-footer__text-logo">RWA Exchange</span>
+        </div>
+      </div>
+      <div class="mxd-footer__footer-blocks">
+        <div class="footer-blocks__column animate-card-3">
+          <div class="footer-blocks__card fullheight-card">
+            <div class="footer-blocks__nav">
+              <ul class="footer-nav">
+                <li class="footer-nav__item anim-uni-in-up">
+                  <a href="index-digital-agency.html" class="footer-nav__link btn-anim">
+                    <span class="btn-caption">Platform</span>
+                  </a>
+                </li>
+                <li class="footer-nav__item anim-uni-in-up">
+                  <a href="about-us.html" class="footer-nav__link btn-anim">
+                    <span class="btn-caption">About Us</span>
+                  </a>
+                </li>
+                <li class="footer-nav__item anim-uni-in-up">
+                  <a href="works-simple.html" class="footer-nav__link btn-anim">
+                    <span class="btn-caption">Solutions</span>
+                  </a>
+                </li>
+                <li class="footer-nav__item anim-uni-in-up">
+                  <a href="services.html" class="footer-nav__link btn-anim">
+                    <span class="btn-caption">API Docs</span>
+                  </a>
+                </li>
+                <li class="footer-nav__item anim-uni-in-up">
+                  <a href="blog-standard.html" class="footer-nav__link btn-anim">
+                    <span class="btn-caption">Insights</span>
+                  </a>
+                </li>
+                <li class="footer-nav__item anim-uni-in-up">
+                  <a href="contact.html" class="footer-nav__link btn-anim">
+                    <span class="btn-caption">Contact</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div class="footer-blocks__links anim-uni-in-up">
+              <a class="btn btn-line-xsmall btn-muted slide-right anim-no-delay" href="#0">
+                <span class="btn-caption">Privacy Policy</span>
+                <i class="ph ph-arrow-right"></i>
+              </a>
+              <a class="btn btn-line-xsmall btn-muted slide-right anim-no-delay" href="#0">
+                <span class="btn-caption">Terms & Conditions</span>
+                <i class="ph ph-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-blocks__column animate-card-3">
+          <div class="footer-blocks__card">
+            <p class="mxd-point-subtitle anim-uni-in-up">
+              <svg version="1.1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="20px" height="20px" viewBox="0 0 20 20" fill="currentColor">
+                <path fill="currentColor" d="M19.6,9.6c0,0-3,0-4,0c-0.4,0-1.8-0.2-1.8-0.2c-0.6-0.1-1.1-0.2-1.6-0.6c-0.5-0.3-0.9-0.8-1.2-1.2c-0.3-0.4-0.4-0.9-0.5-1.4c0,0-0.1-1.1-0.2-1.5c-0.1-1.1,0-4.4,0-4.4C10.4,0.2,10.2,0,10,0S9.6,0.2,9.6,0.4c0,0,0.1,3.3,0,4.4c0,0.4-0.2,1.5-0.2,1.5C9.4,6.7,9.2,7.2,9,7.6C8.7,8.1,8.2,8.5,7.8,8.9c-0.5,0.3-1,0.5-1.6,0.6c0,0-1.2,0.1-1.7,0.2c-1,0.1-4.2,0-4.2,0C0.2,9.6,0,9.8,0,10c0,0.2,0.2,0.4,0.4,0.4c0,0,3.1-0.1,4.2,0c0.4,0,1.7,0.2,1.7,0.2c0.6,0.1,1.1,0.2,1.6,0.6c0.4,0.3,0.8,0.7,1.1,1.1c0.3,0.5,0.5,1,0.6,1.6c0,0,0.1,1.3,0.2,1.7c0,1,0,4.1,0,4.1c0,0.2,0.2,0.4,0.4,0.4s0.4-0.2,0.4-0.4c0,0,0-3.1,0-4.1c0-0.4,0.2-1.7,0.2-1.7c0.1-0.6,0.2-1.1,0.6-1.6c0.3-0.4,0.7-0.8,1.1-1.1c0.5-0.3,1-0.5,1.6-0.6c0,0,1.3-0.1,1.8-0.2c1,0,4,0,4,0c0.2,0,0.4-0.2,0.4-0.4C20,9.8,19.8,9.6,19.6,9.6L19.6,9.6z"></path>
+              </svg>
+              <a href="mailto:hello@rwaezy.com?subject=Inquiry%20from%20RWAezy.com">hello@rwaezy.com</a>
+            </p>
+          </div>
+          <div class="footer-blocks__card">
+            <p class="mxd-point-subtitle anim-uni-in-up">
+              <svg version="1.1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="20px" height="20px" viewBox="0 0 20 20" fill="currentColor">
+                <path fill="currentColor" d="M19.6,9.6c0,0-3,0-4,0c-0.4,0-1.8-0.2-1.8-0.2c-0.6-0.1-1.1-0.2-1.6-0.6c-0.5-0.3-0.9-0.8-1.2-1.2c-0.3-0.4-0.4-0.9-0.5-1.4c0,0-0.1-1.1-0.2-1.5c-0.1-1.1,0-4.4,0-4.4C10.4,0.2,10.2,0,10,0S9.6,0.2,9.6,0.4c0,0,0.1,3.3,0,4.4c0,0.4-0.2,1.5-0.2,1.5C9.4,6.7,9.2,7.2,9,7.6C8.7,8.1,8.2,8.5,7.8,8.9c-0.5,0.3-1,0.5-1.6,0.6c0,0-1.2,0.1-1.7,0.2c-1,0.1-4.2,0-4.2,0C0.2,9.6,0,9.8,0,10c0,0.2,0.2,0.4,0.4,0.4c0,0,3.1-0.1,4.2,0c0.4,0,1.7,0.2,1.7,0.2c0.6,0.1,1.1,0.2,1.6,0.6c0.4,0.3,0.8,0.7,1.1,1.1c0.3,0.5,0.5,1,0.6,1.6c0,0,0.1,1.3,0.2,1.7c0,1,0,4.1,0,4.1c0,0.2,0.2,0.4,0.4,0.4s0.4-0.2,0.4-0.4c0,0,0-3.1,0-4.1c0-0.4,0.2-1.7,0.2-1.7c0.1-0.6,0.2-1.1,0.6-1.6c0.3-0.4,0.7-0.8,1.1-1.1c0.5-0.3,1-0.5,1.6-0.6c0,0,1.3-0.1,1.8-0.2c1,0,4,0,4,0c0.2,0,0.4-0.2,0.4-0.4C20,9.8,19.8,9.6,19.6,9.6L19.6,9.6z"></path>
+              </svg>
+              <a href="tel:+18001234567">+1 800-123-4567</a> </p>
+          </div>
+          <div class="footer-blocks__card fill-card notify">
+            <div class="footer-blocks__title anim-uni-in-up">
+              <p class="footer-blocks__title-m">Stay updated with our insights:</p>
+            </div>
+            <div class="form-container anim-uni-in-up">
+              <div class="form__reply subscription-ok">
+                <span class="reply__text">Success! You're subscribed to RWAezy insights.</span>
+              </div>
+              <div class="form__reply subscription-error">
+                <span class="reply__text">Oops! Something went wrong. Please try again.</span>
+              </div>
+              <form class="form notify-form form-light">
+                <input type="email" placeholder="Your Email" required>
+                <button class="btn btn-form btn-absolute-right btn-muted slide-right-up anim-no-delay" type="submit">
+                  <i class="ph ph-arrow-up-right"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+        <div class="footer-blocks__column animate-card-3">
+          <div class="footer-blocks__card fullheight-card">
+            <div class="footer-blocks__block">
+              <div class="footer-blocks__title anim-uni-in-up">
+                <p class="footer-blocks__title-l">Community</p>
+              </div>
+              <div class="footer-blocks__socials">
+                <ul class="footer-socials">
+                  <li class="footer-socials__item anim-uni-in-up"><a href="https://twitter.com/RWAezy" class="footer-socials__link" target="_blank">Twitter</a></li>
+                  <li class="footer-socials__item anim-uni-in-up"><a href="https://www.linkedin.com/company/rwaezy" class="footer-socials__link" target="_blank">LinkedIn</a></li>
+                  <li class="footer-socials__item anim-uni-in-up"><a href="https://medium.com/rwaezy" class="footer-socials__link" target="_blank">Medium</a></li>
+                  <li class="footer-socials__item anim-uni-in-up"><a href="https://github.com/RWAezy" class="footer-socials__link" target="_blank">Github</a></li>
+                  <li class="footer-socials__item anim-uni-in-up"><a href="https://discord.gg/rwaezy" class="footer-socials__link" target="_blank">Discord</a></li>
+                  <li class="footer-socials__item anim-uni-in-up"><a href="https://t.me/rwaezy" class="footer-socials__link" target="_blank">Telegram</a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="footer-blocks__links anim-uni-in-up">
+              <p class="t-xsmall t-muted">
+                <a class="no-effect" href="#0" target="_blank">RWA Exchange</a>
+                <i class="ph-bold ph-copyright"></i>
+                2024
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      </footer>
+    <a href="#0" id="to-top" class="btn btn-round btn-to-top slide-up anim-no-delay">
+      <i class="ph ph-arrow-up"></i>
+    </a>
+    <script src="js/libs.min.js"></script>
+    <script src="js/app.js"></script>
+    <script type="application/json" id="assets-json">[
+      {"id":"asset-1","name":"Prime Manhattan Apartment Complex","category":"Real Estate","location":"New York, NY","valueUSD":2400000,"estYield":8.2,"tokensAvailable":860,"tokensTotal":2400,"authenticated":true,"image":"https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba?q=80&w=1600&auto=format&fit=crop"},
+      {"id":"asset-2","name":"Downtown Financial Center","category":"Real Estate","location":"Singapore","valueUSD":5800000,"estYield":6.7,"tokensAvailable":2100,"tokensTotal":5800,"authenticated":true,"image":"https://images.unsplash.com/photo-1494390248081-4e521a5940db?q=80&w=1600&auto=format&fit=crop"},
+      {"id":"asset-3","name":"LBMA Certified Gold Reserves","category":"Gold","location":"Swiss Vault","valueUSD":850000,"estYield":4.1,"tokensAvailable":340,"tokensTotal":850,"authenticated":true,"image":"https://images.unsplash.com/photo-1605721911519-3dfeb3be25e7?q=80&w=1600&auto=format&fit=crop"},
+      {"id":"asset-4","name":"Contemporary Art Collection","category":"Art","location":"London Gallery","valueUSD":1200000,"estYield":12.5,"tokensAvailable":980,"tokensTotal":1200,"authenticated":true,"image":"https://images.unsplash.com/photo-1504194104404-433180773017?q=80&w=1600&auto=format&fit=crop"}
+    ]</script>
+    <script src="js/marketplace.js"></script>
+    <script>
+      // Updated counters to reflect RWA metric goals
+    const statsCounter1 = new countUp.CountUp("stats-counter-1", 20, {suffix: 'M+', decimal: ',', startVal: 0, duration: 4}); // $20M+ TVL
+    const statsCounter2 = new countUp.CountUp("stats-counter-2", 1500, {suffix: '+', duration: 3}); // 1500+ Token Holders
+    const statsCounter3 = new countUp.CountUp("stats-counter-3", 10, {suffix: '+', duration: 2.5}); // 10+ Jurisdictions
+    const statsCounter4 = new countUp.CountUp("stats-counter-4", 15, {suffix: '+', duration: 3.5}); // 15+ Assets Tokenized
+    statsCounter1.start();
+    statsCounter2.start();
+    statsCounter3.start();
+    statsCounter4.start();
+
+    // Yield Calculator logic
+    document.addEventListener('DOMContentLoaded', function() {
+      const inv = document.getElementById('inv-amount');
+      const apy = document.getElementById('exp-apy');
+      const monthly = document.getElementById('yield-monthly');
+      const yearly = document.getElementById('yield-yearly');
+      if (!inv || !apy || !monthly || !yearly) return;
+      const fmt = v => '$' + Number(v).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      function updateYield() {
+        const principal = parseFloat(inv.value) || 0;
+        const apyVal = (parseFloat(apy.value) || 0) / 100;
+        const y = principal * apyVal;
+        const m = y / 12;
+        yearly.textContent = fmt(y);
+        monthly.textContent = fmt(m);
+      }
+      inv.addEventListener('input', updateYield);
+      apy.addEventListener('input', updateYield);
+      updateYield();
+    });
+    </script>
+    
+  </body>
+
+</html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+  <head>
+    <meta charset="UTF-8">
+
+    <!-- Page Title -->
+    <title>RWAezy — DAO Governance</title>
+
+    <!-- Meta Tags -->
+    <meta name="description" content="RWAezy DAO: on-chain governance for RWA programs — proposals, voting, role permissions, automations, and auditable logs.">
+    <meta name="keywords" content="RWA, DAO, governance, proposals, voting, treasury, permissions, web3">
+    <meta name="author" content="RWAezy">
+
+    <!-- Viewport Meta-->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+    <!-- Template Favicon & Icons Start -->
+    <link rel="icon" href="img/favicon/favicon.ico" sizes="any">
+    <link rel="icon" href="img/favicon/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="img/favicon/apple-touch-icon.png">
+    <link rel="manifest" href="img/favicon/manifest.webmanifest">
+    <!-- Template Favicon & Icons End -->
+
+    <!-- Facebook Metadata Start -->
+    <meta property="og:image:height" content="1200">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:title" content="RWAezy — DAO Governance">
+    <meta property="og:description" content="On-chain governance for RWAs: proposals, voting, permissions, and automations.">
+    <meta property="og:url" content="https://rwaezy.example">
+    <meta property="og:image" content="img/og-image.jpg">
+    <!-- Facebook Metadata End -->
+
+    <!-- Template Styles Start -->
+    <link rel="stylesheet" type="text/css" href="css/loaders/loader.css">
+    <link rel="stylesheet" type="text/css" href="css/plugins.css">
+    <link rel="stylesheet" type="text/css" href="css/main.css">
+    <!-- Template Styles End -->
+
+    <!-- Custom Browser Color Start -->
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FAF7F6">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#161616">
+    <meta name="msapplication-navbutton-color" content="#161616">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <!-- Custom Browser Color End -->
+    
+  </head>
+
+  <body>
+
+    <!-- Loader Start -->
+    <div id="loader" class="loader">
+      <div class="loader__wrapper">
+        <div class="loader__content">
+          <div class="loader__count">
+            <span class="count__text">0</span>
+            <span class="count__percent">%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Loader End -->
+
+    <!-- Header Start -->
+    <header id="header" class="mxd-header">
+      <div class="mxd-header__logo loading__fade">
+        <a href="index-digital-agency.html" class="mxd-logo">
+          <svg class="mxd-logo__image" version="1.1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 56 56" style="enable-background:new 0 0 56 56;" xml:space="preserve">
+            <style type="text/css">.mxd-logo__bg{fill:var(--base-opp);} .mxd-logo__cat{clip-path:url(#mxd-logo__id);fill:var(--base);}</style>
+            <path class="mxd-logo__bg" d="M56,28c0,11.1-2.9,28-28,28S0,39.1,0,28S2.9,0,28,0S56,16.9,56,28z"/>
+            <g>
+              <defs>
+                <path id="mxd-logo__clippath" d="M28,0C2.9,0,0,16.9,0,28s2.9,28,28,28s28-16.9,28-28S53.1,0,28,0z"/>
+              </defs>
+              <clipPath id="mxd-logo__id">
+                <use xlink:href="#mxd-logo__clippath"  style="overflow:visible;"/>
+              </clipPath>
+              <path class="mxd-logo__cat" d="M33.6,34.5h0.9 c0.5,0,0.9,0.4,0.9,0.9v3.7c0,0.5-0.4,0.9-0.9,0.9h-0.9c-0.5,0-0.9-0.4-0.9-0.9v-3.7C32.7,34.9,33.1,34.5,33.6,34.5z"/>
+            </g>
+          </svg>
+          <span class="mxd-logo__text">RWAezy</span>
+        </a>
+      </div>
+      <div class="mxd-header__controls loading__fade">
+        <button id="color-switcher" class="mxd-color-switcher" type="button" role="switch" aria-label="light/dark mode" aria-checked="true"></button>
+        <a class="btn btn-anim btn-default btn-mobile-icon btn-outline slide-right-up" href="contact.html">
+          <span class="btn-caption">Say Hello</span>
+          <i class="ph-bold ph-arrow-up-right"></i>
+        </a>
+      </div>
+    </header>
+    <!-- Header End -->
+
+    <!-- Page Content Start -->
+    <main id="mxd-page-content" class="mxd-page-content inner-page-content">
+
+      <!-- Section - Inner Page Headline Start -->
+      <div class="mxd-section mxd-section-inner-headline padding-headline-pre-block">
+        <div class="mxd-container grid-container">
+          <div class="mxd-block loading-wrap">
+            <div class="container-fluid px-0">
+              <div class="row gx-0">
+                <div class="col-12 col-xl-2 mxd-grid-item no-margin">
+                  <div class="mxd-block__name name-inner-headline loading__item">
+                    <p class="mxd-point-subtitle">
+                      <svg version="1.1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="20px" height="20px" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill="currentColor" d="M19.6,9.6c0,0-3,0-4,0c-0.4,0-1.8-0.2-1.8-0.2c-0.6-0.1-1.1-0.2-1.6-0.6c-0.5-0.3-0.9-0.8-1.2-1.2"/>
+                      </svg>
+                      <span>DAO</span>
+                    </p>
+                  </div>
+                </div>
+                <div class="col-12 col-xl-10 mxd-grid-item no-margin">
+                  <div class="mxd-block__content">
+                    <div class="mxd-block__inner-headline">
+                      <h1 class="inner-headline__title headline-img-before headline-img-04 loading__item">DAO Governance</h1>
+                      <!-- <p class="inner-headline__text t-large t-bright"></p> -->
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Section - Inner Page Headline End -->
+
+      <!-- Section - DAO Features Start -->
+      <div class="mxd-section overflow-hidden padding-default">
+        <div class="mxd-container grid-container">
+          <div class="mxd-block">
+            <div class="mxd-services-list grid-top hover-reveal">
+              <!-- item -->
+              <div class="mxd-services-list__item hover-reveal__item">
+                <div class="mxd-services-list__border anim-uni-in-up"></div>
+                <div class="hover-reveal__content hover-reveal-360x440">
+                  <img class="hover-reveal__image" src="https://dummyimage.com/360x440/5d5d5d/838383" alt="RWAezy DAO">
+                </div>
+                <div class="mxd-services-list__inner">
+                  <div class="container-fluid px-0">
+                    <div class="row gx-0">
+                      <div class="col-12 col-xl-7 mxd-grid-item no-margin">
+                        <div class="mxd-services-list__title anim-uni-in-up">
+                          <p>Proposals & Voting</p>
+                        </div>
+                      </div>
+                      <div class="col-12 col-xl-3 mxd-grid-item no-margin">
+                        <div class="mxd-services-list__descr anim-uni-in-up">
+                          <p>Create proposals, configure quorum/thresholds, and run time-locked votes with on-chain execution.</p>
+                        </div>
+                      </div>
+                      <div class="col-12 col-xl-2 mxd-grid-item no-margin">
+                        <div class="mxd-services-list__tagslist">
+                          <ul>
+                            <li class="anim-uni-in-up"><p>Quorum</p></li>
+                            <li class="anim-uni-in-up"><p>Thresholds</p></li>
+                            <li class="anim-uni-in-up"><p>Timelock</p></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="mxd-services-list__border anim-uni-in-up"></div>
+              </div>
+              <!-- item -->
+              <div class="mxd-services-list__item hover-reveal__item">
+                <div class="mxd-services-list__border anim-uni-in-up"></div>
+                <div class="hover-reveal__content hover-reveal-360x440">
+                  <img class="hover-reveal__image" src="https://dummyimage.com/360x440/5d5d5d/838383" alt="RWAezy DAO">
+                </div>
+                <div class="mxd-services-list__inner">
+                  <div class="container-fluid px-0">
+                    <div class="row gx-0">
+                      <div class="col-12 col-xl-7 mxd-grid-item no-margin">
+                        <div class="mxd-services-list__title anim-uni-in-up">
+                          <p>Role Permissions</p>
+                        </div>
+                      </div>
+                      <div class="col-12 col-xl-3 mxd-grid-item no-margin">
+                        <div class="mxd-services-list__descr anim-uni-in-up">
+                          <p>Granular, auditable permissions for issuers, admins, signers, and viewers across programs.</p>
+                        </div>
+                      </div>
+                      <div class="col-12 col-xl-2 mxd-grid-item no-margin">
+                        <div class="mxd-services-list__tagslist">
+                          <ul>
+                            <li class="anim-uni-in-up"><p>RBAC</p></li>
+                            <li class="anim-uni-in-up"><p>Multisig</p></li>
+                            <li class="anim-uni-in-up"><p>Audit</p></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="mxd-services-list__border anim-uni-in-up"></div>
+              </div>
+              <!-- item -->
+              <div class="mxd-services-list__item hover-reveal__item">
+                <div class="mxd-services-list__border anim-uni-in-up"></div>
+                <div class="hover-reveal__content hover-reveal-360x440">
+                  <img class="hover-reveal__image" src="https://dummyimage.com/360x440/5d5d5d/838383" alt="RWAezy DAO">
+                </div>
+                <div class="mxd-services-list__inner">
+                  <div class="container-fluid px-0">
+                    <div class="row gx-0">
+                      <div class="col-12 col-xl-7 mxd-grid-item no-margin">
+                        <div class="mxd-services-list__title anim-uni-in-up">
+                          <p>Treasury & Automations</p>
+                        </div>
+                      </div>
+                      <div class="col-12 col-xl-3 mxd-grid-item no-margin">
+                        <div class="mxd-services-list__descr anim-uni-in-up">
+                          <p>Manage program treasuries and automate actions like distributions and parameter updates.</p>
+                        </div>
+                      </div>
+                      <div class="col-12 col-xl-2 mxd-grid-item no-margin">
+                        <div class="mxd-services-list__tagslist">
+                          <ul>
+                            <li class="anim-uni-in-up"><p>Treasury</p></li>
+                            <li class="anim-uni-in-up"><p>Distributions</p></li>
+                            <li class="anim-uni-in-up"><p>Actions</p></li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="mxd-services-list__border anim-uni-in-up"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Section - DAO Features End -->
+
+      <!-- Section - CTA Start -->
+      <div class="mxd-section overflow-hidden">
+        <div class="mxd-container">
+          <div class="mxd-block">
+            <div class="mxd-promo">
+              <div class="mxd-promo__inner anim-zoom-out-container">
+                <div class="mxd-promo__bg"></div>
+                <div class="mxd-promo__content">
+                  <p class="mxd-promo__title anim-uni-in-up">
+                    <span class="mxd-promo__icon">
+                      <img src="https://dummyimage.com/100x100/838383/5d5d5d" alt="Icon">
+                    </span>
+                    <span class="mxd-promo__caption reveal-type">Ready to set up governance?</span>
+                  </p>
+                  <div class="mxd-promo__controls anim-uni-in-up">
+                    <a class="btn btn-anim btn-default btn-large btn-additional slide-right-up" href="contact.html">
+                      <span class="btn-caption">Talk to us</span>
+                      <i class="ph-bold ph-arrow-up-right"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Section - CTA End -->
+
+    </main>
+    <!-- Page Content End -->
+
+    <!-- Footer Start -->
+    <footer id="mxd-footer" class="mxd-footer">
+      <div class="mxd-footer__footer-blocks">
+        <div class="footer-blocks__column animate-card-3">
+          <div class="footer-blocks__card fullheight-card">
+            <div class="footer-blocks__nav">
+              <ul class="footer-nav">
+                <li class="footer-nav__item anim-uni-in-up"><a href="index-digital-agency.html" class="footer-nav__link btn-anim"><span class="btn-caption">Home</span></a></li>
+                <li class="footer-nav__item anim-uni-in-up"><a href="services.html" class="footer-nav__link btn-anim"><span class="btn-caption">Services</span></a></li>
+                <li class="footer-nav__item anim-uni-in-up"><a href="about-us.html" class="footer-nav__link btn-anim"><span class="btn-caption">About</span></a></li>
+                <li class="footer-nav__item anim-uni-in-up"><a href="contact.html" class="footer-nav__link btn-anim"><span class="btn-caption">Contact</span></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!-- To Top Button Start -->
+    <a href="#0" id="to-top" class="btn btn-to-top slide-up anim-no-delay">
+      <i class="ph ph-arrow-up"></i>
+    </a>
+    <!-- To Top Button End -->
+
+    <!-- Load Scripts Start -->
+    <script src="js/libs.min.js"></script>
+    <script src="js/app.js"></script>
+    <!-- Load Scripts End -->
+    
+  </body>
+
+</html>
+
